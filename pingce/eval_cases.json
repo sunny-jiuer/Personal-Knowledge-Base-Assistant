@@ -1,0 +1,96 @@
+{
+  "_字段说明": {
+    "question": "必填，要检索的问题原文",
+    "expected_files": "必填，期望命中的文件名列表，必须与入库时的文件名完全一致；填空数组 [] 表示这道题在知识库里应当没有答案",
+    "expected_pages": "可选，期望命中的页码列表；PDF 页码从 1 开始，txt/md/图片固定为 0。留空只统计文件级命中，填写后额外统计页级命中",
+    "expected_keywords": "可选，片段级关键词列表，用于判断命中的片段里是否真的包含答案。关键词按原文精确匹配，可分布在同文件的多个片段中；留空不统计片段级指标",
+    "note": "可选，备注这道题考察什么"
+  },
+  "cases": [
+    {
+      "id": "q01",
+      "question": "出差回来以后，报销最晚什么时候交？",
+      "expected_files": ["差旅报销制度.md"],
+      "expected_keywords": ["7 个工作日"],
+      "note": "单点事实，口语化提问，定位提交时限"
+    },
+    {
+      "id": "q02",
+      "question": "报销金额超过 5000 元需要谁审批？",
+      "expected_files": ["差旅报销制度.md"],
+      "expected_keywords": ["5000 元", "双签"],
+      "note": "单点事实，定位审批权限；文件容易命中但片段可能错，用来检验片段级指标"
+    },
+    {
+      "id": "q03",
+      "question": "去北京上海出差，酒店一晚最多能报多少钱，超了怎么办？",
+      "expected_files": ["差旅报销制度.md"],
+      "expected_keywords": ["600 元", "超标"],
+      "note": "同一段落内的两个事实，口语化同义提问"
+    },
+    {
+      "id": "q04",
+      "question": "发票弄丢了还能报账吗？去国外出差的花费按什么价格折算？",
+      "expected_files": ["差旅报销制度.md"],
+      "expected_keywords": ["发票遗失", "中间价"],
+      "note": "跨片段：发票要求与第七章国际差旅分布在不同片段"
+    },
+    {
+      "id": "q05",
+      "question": "投影仪和 HDMI 线怎么借用，会议结束后会议室要保持什么状态？",
+      "expected_files": ["会议室与设备使用规则.md"],
+      "expected_keywords": ["HDMI", "会后整理"],
+      "note": "跨片段：设备借用与会后整理分布在不同片段"
+    },
+    {
+      "id": "q06",
+      "question": "新同事第一天报到要准备哪些材料？",
+      "expected_files": ["新员工入职指引.md"],
+      "expected_keywords": ["身份证", "离职证明"],
+      "note": "单点事实，列举类答案"
+    },
+    {
+      "id": "q07",
+      "question": "试用期多久，转正申请要提前几个工作日提交？",
+      "expected_files": ["新员工入职指引.md"],
+      "expected_keywords": ["3 个月", "10 个工作日"],
+      "note": "同一段落内的两个事实"
+    },
+    {
+      "id": "q08",
+      "question": "版本号怎么组成，发布分支用什么前缀？",
+      "expected_files": ["产品发布流程.pdf"],
+      "expected_pages": [1],
+      "expected_keywords": ["主版本.次版本.修订号", "release/"],
+      "note": "页级与片段级：答案在第一页"
+    },
+    {
+      "id": "q09",
+      "question": "新版本先放给多少用户试用，要观察多长时间？",
+      "expected_files": ["产品发布流程.pdf"],
+      "expected_pages": [2],
+      "expected_keywords": ["10% 的用户", "24 小时"],
+      "note": "页级与片段级：答案在第二页"
+    },
+    {
+      "id": "q10",
+      "question": "一般安排在周几晚上上线？出了问题回滚谁拍板？",
+      "expected_files": ["产品发布流程.pdf"],
+      "expected_pages": [3],
+      "expected_keywords": ["周二", "值班负责人"],
+      "note": "页级与片段级：答案在第三页"
+    },
+    {
+      "id": "q11",
+      "question": "公司年会在什么时候举办？",
+      "expected_files": [],
+      "note": "无答案题，检验是否误召回"
+    },
+    {
+      "id": "q12",
+      "question": "员工每月有几天带薪病假？",
+      "expected_files": [],
+      "note": "无答案题，知识库只提到病假按员工手册执行"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+﻿.venv\Scripts\python.exe : 2026-11-10 11:05:06,550 - base.py - 95 - INFO - Setting `use_raw_api` to True when using `Qw
+en3-Max`
+所在位置 行:15 字符: 1748
++ ... M = 'dumb'; .venv\Scripts\python.exe 2026-11-10\qwen-agent-kb\work\ve ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (2026-11-10 11:0...ing `Qwen3-Max`:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+2026-11-10 11:05:06,600 - base.py - 780 - INFO - ALL tokens: 6, Available tokens: 58000
+2026-11-10 11:05:14,592 - base.py - 780 - INFO - ALL tokens: 27, Available tokens: 58000
+{
+  "chat_qwen_plus": {
+    "ok": true,
+    "result": "收到"
+  },
+  "embedding_v4": {
+    "ok": true,
+    "result": {
+      "count": 2,
+      "dim": 1024,
+      "usage": {
+        "total_tokens": 17
+      }
+    }
+  },
+  "ocr_vl": {
+    "ok": true,
+    "result": "知识库测试：报销流程需在7个工作日内提交。审批人：财务部 张经理"
+  }
+}

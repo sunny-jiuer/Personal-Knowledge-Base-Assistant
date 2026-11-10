@@ -1,0 +1,42 @@
+﻿.venv\Scripts\python.exe : 2026-11-10 11:10:30,428 - base.py - 780 - INFO - ALL tokens: 26, Available tokens: 58000
+所在位置 行:15 字符: 1748
++ ... M = 'dumb'; .venv\Scripts\python.exe 2026-11-10\qwen-agent-kb\work\e2 ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (2026-11-10 11:1...e tokens: 58000:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+2026-11-10 11:10:39,658 - base.py - 95 - INFO - Setting `use_raw_api` to True when using `Qwen3-Max`
+2026-11-10 11:10:39,660 - base.py - 780 - INFO - ALL tokens: 339, Available tokens: 57856
+2026-11-10 11:10:40,987 - base.py - 780 - INFO - ALL tokens: 332, Available tokens: 57856
+2026-11-10 11:10:42,137 - base.py - 780 - INFO - ALL tokens: 324, Available tokens: 57856
+入库结果: {"skipped": false, "doc_id": "b84bc4123fff4529a455717f20db5300", "filename": "差旅报销制度.md", "chunk_count": 1, "page_count": 1, "parser": "Markdown"}
+入库结果: {"skipped": false, "doc_id": "f3be00f6aeb24666a93fdb07627f46c1", "filename": "使用说明.txt", "chunk_count": 1, "page_count": 1, "parser": "TXT"}
+入库结果: {"skipped": false, "doc_id": "edd4f0171d9e4ab3976d902bb711c916", "filename": "会议室规则_扫描件.pdf", "chunk_count": 1, "page_count": 1, "parser": "PDF（OCR 1/1 页）"}
+
+文档列表:
+{"id": "edd4f0171d9e4ab3976d902bb711c916", "filename": "会议室规则_扫描件.pdf", "stored_path": "D:\\项目集\\AI应用工程师修仙之路\\自我检验的项目从0-1搭建\\个人知识库助手\\2026-11-10\\qwen-agent-kb\\work\\test_data\\uploads\\edd4f0171d9e4ab3976d902bb711c916.pdf", "sha256": "f1a208c4773c7b821529ff7d59e2b727465b0850783d1d041b2f0a746730b9c7", "size": 2235569, "page_count": 1, "chunk_count": 1, "parser": "PDF（OCR 1/1 页）", "created_at": "2026-11-10T11:10:39"}
+{"id": "f3be00f6aeb24666a93fdb07627f46c1", "filename": "使用说明.txt", "stored_path": "D:\\项目集\\AI应用工程师修仙之路\\自我检验的项目从0-1搭建\\个人知识库助手\\2026-11-10\\qwen-agent-kb\\work\\test_data\\uploads\\f3be00f6aeb24666a93fdb07627f46c1.txt", "sha256": "2c13c558806ed12b852894be9b090ab2c0b1e209244a0657cfd060b8c31e1a38", "size": 322, "page_count": 1, "chunk_count": 1, "parser": "TXT", "created_at": "2026-11-10T11:10:30"}
+{"id": "b84bc4123fff4529a455717f20db5300", "filename": "差旅报销制度.md", "stored_path": "D:\\项目集\\AI应用工程师修仙之路\\自我检验的项目从0-1搭建\\个人知识库助手\\2026-11-10\\qwen-agent-kb\\work\\test_data\\uploads\\b84bc4123fff4529a455717f20db5300.md", "sha256": "dd9367214cfc495351ecae3cf4afc9e0b0c19a9f2524fc8fc7e415f1f9676134", "size": 440, "page_count": 1, "chunk_count": 1, "parser": "Markdown", "created_at": "2026-11-10T11:10:29"}
+
+======================================================================
+问题: 报销需要在出差结束后多久内提交？超过 5000 元需要谁审批？
+  [1] 差旅报销制度.md | page=0 | chunk=0 | score=0.8046
+  [2] 会议室规则_扫描件.pdf | page=1 | chunk=0 | score=0.5047
+  [3] 使用说明.txt | page=0 | chunk=0 | score=0.2846
+回答: 报销需要在出差结束后 7 个工作日内提交 [1]；  
+超过 5000 元的报销需要部门总监和财务总监双签审批 [1]。
+
+======================================================================
+问题: 扫描件里的会议室预订需要提前多久，单次最长多久？
+  [1] 会议室规则_扫描件.pdf | page=1 | chunk=0 | score=0.8291
+  [2] 差旅报销制度.md | page=0 | chunk=0 | score=0.4894
+  [3] 使用说明.txt | page=0 | chunk=0 | score=0.3857
+回答: 扫描件里的会议室预订需要提前一天，单次最长2小时 [1]。
+
+======================================================================
+问题: 公司年假有多少天？
+  [1] 会议室规则_扫描件.pdf | page=1 | chunk=0 | score=0.3879
+  [2] 差旅报销制度.md | page=0 | chunk=0 | score=0.3659
+  [3] 使用说明.txt | page=0 | chunk=0 | score=0.2601
+回答: 材料中没有找到相关信息。  
+原因：所提供的三份材料分别涉及会议室预订规则、差旅报销制度和知识库助手使用说明，均未提及公司年假天数相关内容 [1][2][3]。

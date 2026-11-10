@@ -1,0 +1,12 @@
+# 依赖与虚拟环境
+.venv/
+
+# 运行时数据：向量库、上传原件、SQLite、OCR 页缓存
+data/
+
+# Python 字节码缓存
+__pycache__/
+*.pyc
+
+# 截图临时产物
+.screenshots/

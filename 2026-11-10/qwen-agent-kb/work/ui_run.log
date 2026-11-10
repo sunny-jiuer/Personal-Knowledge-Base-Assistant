@@ -1,0 +1,22 @@
+﻿.venv\Scripts\python.exe : 2026-11-10 11:13:03.759 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thr
+ead 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+所在位置 行:15 字符: 1748
++ ... M = 'dumb'; .venv\Scripts\python.exe 2026-11-10\qwen-agent-kb\work\ui ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (2026-11-10 11:1...g in bare mode.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+2026-11-10 11:13:19,500 - base.py - 780 - INFO - ALL tokens: 26, Available tokens: 58000
+2026-11-10 11:13:28,271 - base.py - 95 - INFO - Setting `use_raw_api` to True when using `Qwen3-Max`
+2026-11-10 11:13:28,274 - base.py - 780 - INFO - ALL tokens: 339, Available tokens: 57856
+入库提示: ['差旅报销制度.md 入库成功，共 1 个片段', '使用说明.txt 入库成功，共 1 个片段', '会议室规则_扫描件.pdf 入库成功，共 1 个片段']
+指标: [('已入库文档', '3'), ('切块总数', '3')]
+回答区域包含 [1]: True
+展开区标题: ['引用来源（3）', '会议室规则_扫描件.pdf · 1 块', '使用说明.txt · 1 块', '差旅报销制度.md · 1 块']
+引用内容包含文件名: True
+会话消息数: 2 | 助手来源数: 3
+新会话后的提示: ['先在左侧上传文档，然后在下方输入问题。']
+切回旧会话后仍能看到回答与引用
+删除确认提示: ['确认删除「会议室规则_扫描件.pdf」及其全部向量？']
+删除后指标: [('已入库文档', '2'), ('切块总数', '2')]
+界面链路验证通过
